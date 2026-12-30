@@ -4,8 +4,6 @@
 
 [下载全部单词表格](https://github.com/ganc0830/typewords-materials/releases/download/v1.0.0/Word-Tables.zip) · [浏览 Excel](03-单词表格/Excel/) · [浏览 CSV](03-单词表格/CSV/) · [下载目录](下载目录.md) · [全部附件](https://github.com/ganc0830/typewords-materials/releases/tag/v1.0.0)
 
-> PDF 正在分批上传。已上线的附件见 [Releases](https://github.com/ganc0830/typewords-materials/releases/tag/v1.0.0)，其余下载链接会在上传完成后生效。
-
 ## 场景词汇
 
 | 分册 | 词条数 | 电子书 | 配套表格 |
